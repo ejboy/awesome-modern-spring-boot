@@ -51,6 +51,7 @@ Spring Boot uses [Micrometer](https://docs.micrometer.io/micrometer/reference/in
 - [Spring Boot Actuator](https://docs.spring.io/spring-boot/reference/actuator/index.html) - Spring Boot's production-ready foundation for application health and management. Use it for health and other operational endpoints, exposing only the endpoints actually needed in production.
 - [Micrometer](https://micrometer.io/) - Spring Boot's standard metrics facade and the basis for its built-in application, JVM, system, HTTP, and other metrics. Instrument and report metrics through Micrometer, using the appropriate registry or export mechanism for the monitoring system in use.
 - [StatLite](https://github.com/PVRLabs/statlite) - Lightweight, self-hosted monitoring for a small number of Spring Boot applications and hosts, without requiring a larger monitoring stack. Focused on application health, latency, errors, JVM metrics, and basic host monitoring.
+- [LogBrew Java SDK](https://github.com/LogBrewCo/sdk/tree/main/java/logbrew-java) - Hosted error tracking with logs and traces for Spring Boot 4 apps. Expose one `LogBrewClient` bean and the auto-configuration traces servlet requests, `RestClient`, JDBC, and cache calls, while the optional Logback appender sends logs linked to each trace.
 
 ## Logging
 
