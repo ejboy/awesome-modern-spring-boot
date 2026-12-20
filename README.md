@@ -68,6 +68,7 @@ Spring Boot uses [Micrometer](https://docs.micrometer.io/micrometer/reference/in
 ## Upgrades and maintenance
 
 - [OpenRewrite](https://docs.openrewrite.org/) - Automated source transformation and migration tooling with strong usefulness for major Spring and Spring Boot upgrades.
+- [sb4-upgrade-scanner](https://github.com/ViperThanks/sb4-upgrade-scanner) - Zero-runtime-dependency static readiness scanner for Spring Boot 4.x and JDK 8 → 25 upgrades, covering Java, Maven, Gradle, YAML and launch files with SARIF output and a GitHub Action.
 
 ## Practices
 
